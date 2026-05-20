@@ -1,0 +1,6 @@
+{
+  "name": "Kimbo - Premium Coffee & Experience",
+  "description": "An ultra-premium, modern, and cinematic website for Kimbo - a luxury coffee shop and experience in Ivano-Frankivsk, featuring an elegant design, a curated menu, authentic reviews, and an AI-powered host.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
